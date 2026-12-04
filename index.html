@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>بحور الحكمة | Buhoor Al-Hikma — للتجارة والمقاولات العامة وخدمات التنظيف</title>
 <meta name="description" content="شركة بحور الحكمة للتجارة والمقاولات العامة وخدمات التنظيف المحدودة — شركة عراقية مسجلة منذ 2013، تنفّذ مشاريع بنى تحتية للماء والمجاري لصالح محافظة بغداد بمحفظة عقود تتجاوز 161 مليار دينار.">
-<meta name="theme-color" content="#040b14">
+<meta name="theme-color" content="#f8f6f1">
 <link rel="canonical" href="https://buhooralhikma.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
@@ -45,8 +45,6 @@
     <div class="preloader__bar"><i></i></div>
   </div>
 </div>
-<div class="grain" aria-hidden="true"></div>
-<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
 
 <!-- ================= NAV ================= -->
 <header class="nav" id="nav">
@@ -82,7 +80,6 @@
 <!-- ================= HERO ================= -->
 <section class="hero" aria-labelledby="heroTitle">
   <canvas id="waves" aria-hidden="true"></canvas>
-  <div class="hero__glow" aria-hidden="true"></div>
   <div class="container hero__inner">
     <div>
       <span class="hero__badge reveal">
@@ -107,7 +104,7 @@
       </div>
     </div>
 
-    <aside class="hero__panel reveal" data-delay="3" aria-label="Portfolio snapshot">
+    <aside class="hero__panel dark reveal" data-delay="3" aria-label="Portfolio snapshot">
       <div class="panel__label">
         <span><span data-l="ar">إجمالي قيمة العقود المُحالة</span><span data-l="en">Total awarded contract value</span></span>
         <span class="num" style="color:var(--gold-300)">2023–2024</span>
@@ -181,7 +178,7 @@
       </div>
     </div>
 
-    <div class="credential reveal" data-delay="2">
+    <div class="credential dark reveal" data-delay="2">
       <img class="credential__seal" src="assets/img/logo-mark.svg" alt="" aria-hidden="true">
       <span class="eyebrow"><span data-l="ar">الهوية القانونية</span><span data-l="en">Legal identity</span></span>
       <h3 style="margin-top:14px"><span data-l="ar">بيانات التسجيل الرسمي</span><span data-l="en">Official registration</span></h3>
@@ -298,26 +295,10 @@
 
     <div class="projects__grid">
       <!-- Feature: Invitation 3/2023 -->
-      <button type="button" class="project project--feature reveal" data-cat="infra" data-project="p2">
+      <button type="button" class="project project--feature reveal" data-cat="infra" data-project="p2" data-img="assets/img/projects/water-plant.jpg">
         <div class="project__visual">
-          <svg viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs>
-              <linearGradient id="pv1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14304d"/><stop offset="1" stop-color="#07121f"/></linearGradient>
-              <linearGradient id="pvg" x1="0" x2="1"><stop offset="0" stop-color="#8a6a2f"/><stop offset=".5" stop-color="#f3dca0"/><stop offset="1" stop-color="#8a6a2f"/></linearGradient>
-            </defs>
-            <rect width="1200" height="320" fill="url(#pv1)"/>
-            <g stroke="rgba(255,255,255,.06)">
-              <path d="M0 80H1200M0 160H1200M0 240H1200"/><path d="M150 0V320M300 0V320M450 0V320M600 0V320M750 0V320M900 0V320M1050 0V320"/>
-            </g>
-            <g fill="none" stroke="url(#pvg)" stroke-width="3" stroke-linecap="round">
-              <path d="M-20 230 C200 230 220 120 420 120 S640 220 820 200 1050 90 1220 100"/>
-              <path d="M-20 260 C240 260 260 170 470 170 S700 250 880 240 1080 150 1220 150" opacity=".45"/>
-            </g>
-            <g fill="#e6c886">
-              <circle cx="420" cy="120" r="7"/><circle cx="820" cy="200" r="7"/><circle cx="1060" cy="104" r="7"/>
-            </g>
-            <g fill="none" stroke="#e6c886" stroke-opacity=".35"><circle cx="420" cy="120" r="22"/><circle cx="820" cy="200" r="22"/><circle cx="1060" cy="104" r="22"/></g>
-          </svg>
+          <img src="assets/img/projects/water-plant.jpg" alt="" loading="lazy" decoding="async">
+          <span class="project__note"><span data-l="ar">صورة توضيحية</span><span data-l="en">Illustrative photo</span></span>
           <span class="project__tag"><span data-l="ar">دعوة مباشرة · ائتلاف</span><span data-l="en">Direct invitation · Consortium</span></span>
         </div>
         <div class="project__body">
@@ -331,17 +312,10 @@
       </button>
 
       <!-- Tender 44/2023 -->
-      <button type="button" class="project reveal" data-cat="water" data-project="p3">
+      <button type="button" class="project reveal" data-cat="water" data-project="p3" data-img="assets/img/projects/pipe-laying.jpg">
         <div class="project__visual">
-          <svg viewBox="0 0 600 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <rect width="600" height="230" fill="#0b2034"/>
-            <g fill="none" stroke="#2aa3a8" stroke-width="2.5" opacity=".9">
-              <path d="M40 180H200V90H360V150H560"/><path d="M200 180V210M360 90V40M480 150V200"/>
-            </g>
-            <g fill="#0b2034" stroke="#7fd3d1" stroke-width="2.5"><circle cx="200" cy="90" r="9"/><circle cx="360" cy="150" r="9"/><circle cx="480" cy="150" r="9"/><circle cx="200" cy="180" r="9"/></g>
-            <g fill="none" stroke="#e6c886" stroke-width="2"><rect x="410" y="40" width="120" height="70" rx="8"/><path d="M425 75h90M425 90h60"/></g>
-            <g fill="#7fd3d1" opacity=".5"><circle cx="100" cy="60" r="3"/><circle cx="130" cy="40" r="2"/><circle cx="80" cy="35" r="2"/></g>
-          </svg>
+          <img src="assets/img/projects/pipe-laying.jpg" alt="" loading="lazy" decoding="async">
+          <span class="project__note"><span data-l="ar">صورة توضيحية</span><span data-l="en">Illustrative photo</span></span>
           <span class="project__tag"><span data-l="ar">منفرد</span><span data-l="en">Sole contractor</span></span>
         </div>
         <div class="project__body">
@@ -355,20 +329,10 @@
       </button>
 
       <!-- Tender 11/2023 -->
-      <button type="button" class="project reveal" data-delay="1" data-cat="sewer" data-project="p1">
+      <button type="button" class="project reveal" data-delay="1" data-cat="sewer" data-project="p1" data-img="assets/img/projects/sewer-truck.jpg">
         <div class="project__visual">
-          <svg viewBox="0 0 600 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <rect width="600" height="230" fill="#101c2c"/>
-            <path d="M0 190H600" stroke="rgba(255,255,255,.12)"/>
-            <g fill="none" stroke="#e6c886" stroke-width="2.5" stroke-linejoin="round">
-              <path d="M120 170V110h180l30 30h60v30z"/><path d="M300 110v30h90"/>
-              <rect x="150" y="120" width="120" height="30" rx="4"/>
-              <path d="M410 140c40 0 60-10 90-40" stroke-dasharray="6 8"/>
-            </g>
-            <g fill="#101c2c" stroke="#e6c886" stroke-width="2.5"><circle cx="170" cy="180" r="14"/><circle cx="350" cy="180" r="14"/></g>
-            <g fill="#2aa3a8" opacity=".7"><circle cx="505" cy="95" r="4"/><circle cx="520" cy="80" r="3"/><circle cx="530" cy="100" r="2.5"/></g>
-            <text x="150" y="60" text-anchor="start" fill="rgba(230,200,134,.5)" font-family="Inter" font-size="34" font-weight="700">×12</text>
-          </svg>
+          <img src="assets/img/projects/sewer-truck.jpg" alt="" loading="lazy" decoding="async">
+          <span class="project__note"><span data-l="ar">صورة توضيحية</span><span data-l="en">Illustrative photo</span></span>
           <span class="project__tag"><span data-l="ar">ائتلاف · توريد</span><span data-l="en">Consortium · Supply</span></span>
         </div>
         <div class="project__body">
@@ -382,18 +346,10 @@
       </button>
 
       <!-- Tender 43/2023 -->
-      <button type="button" class="project reveal" data-cat="water" data-project="p4">
+      <button type="button" class="project reveal" data-cat="water" data-project="p4" data-img="assets/img/projects/baghdad-tigris.jpg">
         <div class="project__visual">
-          <svg viewBox="0 0 600 230" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <rect width="600" height="230" fill="#0a1a2b"/>
-            <g fill="none" stroke="#7fd3d1" stroke-width="2.5">
-              <rect x="90" y="70" width="90" height="110" rx="6"/><rect x="210" y="100" width="90" height="80" rx="6"/><rect x="330" y="60" width="70" height="120" rx="35"/>
-              <path d="M180 120h30M300 140h30M400 120h80v60"/>
-            </g>
-            <g fill="none" stroke="#e6c886" stroke-width="2"><path d="M105 95h60M105 110h60M105 125h60"/><circle cx="255" cy="140" r="18"/><path d="M255 122v36M237 140h36"/></g>
-            <path d="M0 200 q30 -12 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" fill="none" stroke="#2aa3a8" stroke-width="2" opacity=".6"/>
-            <text x="150" y="45" text-anchor="start" fill="rgba(127,211,209,.45)" font-family="Inter" font-size="26" font-weight="700">200 m³/h</text>
-          </svg>
+          <img src="assets/img/projects/baghdad-tigris.jpg" alt="" loading="lazy" decoding="async">
+          <span class="project__note"><span data-l="ar">صورة توضيحية</span><span data-l="en">Illustrative photo</span></span>
           <span class="project__tag"><span data-l="ar">ائتلاف · تشغيل</span><span data-l="en">Consortium · O&amp;M</span></span>
         </div>
         <div class="project__body">
@@ -509,6 +465,10 @@
       <span data-l="en">“Water is the origin of life, and bringing it to every home is a trust. We carry that trust <span class="gold-text">with wisdom and mastery</span>.”</span>
     </blockquote>
     <cite class="reveal" data-delay="2"><span data-l="ar">— إدارة بحور الحكمة</span><span data-l="en">— BUHOOR AL-HIKMA MANAGEMENT</span></cite>
+    <figure class="photo-strip reveal" data-delay="2">
+      <img src="assets/img/projects/baghdad-tigris.jpg" alt="Aerial view of the Tigris River in Baghdad" loading="lazy" decoding="async">
+      <figcaption><span data-l="ar">بغداد ونهر دجلة — حيث نعمل</span><span data-l="en">Baghdad and the Tigris — where we work</span></figcaption>
+    </figure>
   </div>
 </section>
 
@@ -572,7 +532,7 @@
 </main>
 
 <!-- ================= FOOTER ================= -->
-<footer class="footer">
+<footer class="footer dark">
   <div class="container">
     <div class="footer__top">
       <div>
@@ -596,6 +556,13 @@
       <span>© <span class="num" id="year">2026</span> <span data-l="ar">بحور الحكمة. جميع الحقوق محفوظة.</span><span data-l="en">Buhoor Al-Hikma. All rights reserved.</span></span>
       <span><span data-l="ar">رقم الإضبارة 55216 · وزارة التجارة العراقية</span><span data-l="en">File No. 55216 · Iraqi Ministry of Trade</span></span>
     </div>
+    <p class="footer__credits">
+      <span data-l="ar">صور توضيحية من Wikimedia Commons:</span><span data-l="en">Illustrative photos via Wikimedia Commons:</span>
+      <a href="https://commons.wikimedia.org/wiki/File:Water_treatment_plant_in_Ramadi.jpg" target="_blank" rel="noopener">Water treatment plant in Ramadi</a> — Jeremy M. Giacomino, USMC (Public domain) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Pipe_laying.jpg" target="_blank" rel="noopener">Pipe laying</a> — Sammya Nig Ltd (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, cropped) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Sewerage_service_trucks_in_the_Philippines_01.jpg" target="_blank" rel="noopener">Sewerage service truck</a> — RamaGaspar (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>) ·
+      <a href="https://commons.wikimedia.org/wiki/File:Tigris_River_in_Baghdad_(2016).jpg" target="_blank" rel="noopener">Tigris River in Baghdad</a> — DoD photo by Dominique A. Pineiro (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>)
+    </p>
     <div class="footer__giant" aria-hidden="true"><span data-l="ar">بحور الحكمة</span><span data-l="en">Buhoor Al-Hikma</span></div>
   </div>
 </footer>
@@ -607,6 +574,7 @@
 
 <!-- ================= PROJECT DIALOG ================= -->
 <dialog class="modal" id="projectModal" aria-labelledby="modalTitle">
+  <div class="modal__img" id="modalImg" hidden><img src="" alt=""><span><span data-l="ar">صورة توضيحية</span><span data-l="en">Illustrative photo</span></span></div>
   <div class="modal__head">
     <div><span class="eyebrow" id="modalRef"></span><h3 class="display" id="modalTitle"></h3></div>
     <button class="modal__close" type="button" data-close aria-label="Close">×</button>

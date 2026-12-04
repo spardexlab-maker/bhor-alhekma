@@ -93,7 +93,6 @@
   if (cv && cv.getContext) {
     const ctx = cv.getContext('2d');
     let w, h, dpr, t = 0, mx = 0.5, my = 0.5, visible = true;
-    const stars = Array.from({ length: 70 }, () => ({ x: Math.random(), y: Math.random() * 0.55, r: Math.random() * 1.3 + 0.2, p: Math.random() * 6 }));
     const resize = () => {
       dpr = Math.min(devicePixelRatio || 1, 2);
       w = cv.clientWidth; h = cv.clientHeight;
@@ -106,23 +105,18 @@
     const draw = () => {
       if (visible) {
         ctx.clearRect(0, 0, w, h);
-        stars.forEach(s => {
-          ctx.globalAlpha = 0.25 + 0.35 * Math.sin(t * 0.8 + s.p) ** 2;
-          ctx.fillStyle = '#f3dca0';
-          ctx.beginPath(); ctx.arc(s.x * w + (mx - 0.5) * 14, s.y * h + (my - 0.5) * 10, s.r, 0, 7); ctx.fill();
-        });
         for (let i = 0; i < layers; i++) {
           const k = i / (layers - 1);
-          const base = h * (0.58 + k * 0.36);
+          const base = h * (0.6 + k * 0.34);
           const amp = 14 + k * 34 + (my - 0.5) * 10;
           const freq = 0.0016 + k * 0.0009;
           const speed = 0.35 + k * 0.4;
           const g = ctx.createLinearGradient(0, 0, w, 0);
-          const a = 0.1 + (1 - k) * 0.42;
-          g.addColorStop(0, `rgba(42,163,168,${a * 0.6})`);
-          g.addColorStop(0.5 + (mx - 0.5) * 0.4, `rgba(230,200,134,${a})`);
-          g.addColorStop(1, `rgba(42,163,168,${a * 0.5})`);
-          ctx.strokeStyle = g; ctx.lineWidth = 1 + (1 - k) * 0.6; ctx.globalAlpha = 1;
+          const a = 0.12 + (1 - k) * 0.38;
+          g.addColorStop(0, `rgba(31,143,149,${a * 0.7})`);
+          g.addColorStop(0.5 + (mx - 0.5) * 0.4, `rgba(192,146,67,${a})`);
+          g.addColorStop(1, `rgba(14,42,71,${a * 0.45})`);
+          ctx.strokeStyle = g; ctx.lineWidth = 1 + (1 - k) * 0.8; ctx.globalAlpha = 1;
           ctx.beginPath();
           for (let x = -10; x <= w + 10; x += 8) {
             const y = base + Math.sin(x * freq + t * speed + i) * amp + Math.sin(x * freq * 2.3 - t * speed * 0.7) * amp * 0.35;
@@ -204,6 +198,8 @@
   function openProject(id) {
     const p = P[id]; if (!p || !modal) return;
     const d = p[root.lang === 'en' ? 'en' : 'ar'];
+    const img = $('#modalImg'), card = $(`.project[data-project="${id}"]`);
+    if (img && card && card.dataset.img) { img.hidden = false; $('img', img).src = card.dataset.img; } else if (img) img.hidden = true;
     $('#modalRef').textContent = p.ref;
     $('#modalTitle').textContent = d.title;
     $('#modalBody').innerHTML =
